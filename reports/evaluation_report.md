@@ -1,6 +1,6 @@
 # Model Training & Held-Out Evaluation Report
 
-- **Selected Final Model**: **Gradient Boosting** (`v20261223-211413`)
+- **Selected Final Model**: **Gradient Boosting** (`v20261223-225038`)
 - **Selection Criterion**: Lowest 5-fold CV MAE inside the training split (`n=1167`)
 - **Held-Out Test Split**: `292` unseen properties (20%, stratified by price quantiles)
 - **Prediction Interval (80% Conformal)**: Relative residual quantiles `[-13.6%, +15.3%]`, empirical test coverage = **80.5%**

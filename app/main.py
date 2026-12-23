@@ -32,6 +32,7 @@ from src.config import (
 from src.monitor import compute_monitoring_summary
 
 TEMPLATES_DIR = Path(__file__).resolve().parent / "templates"
+STATIC_DIR = Path(__file__).resolve().parent / "static"
 
 app = FastAPI(
     title="Real Estate Price Prediction API",
@@ -42,6 +43,9 @@ app = FastAPI(
     ),
     version="1.0.0",
 )
+
+if STATIC_DIR.exists():
+    app.mount("/static", StaticFiles(directory=str(STATIC_DIR)), name="static")
 
 if FIGURES_DIR.exists():
     app.mount("/figures", StaticFiles(directory=str(FIGURES_DIR)), name="figures")

@@ -1,7 +1,7 @@
 {
-  "model_version": "v20261223-211413",
+  "model_version": "v20261223-225858",
   "selected_model": "Gradient Boosting",
-  "trained_at_utc": "2026-12-23T21:14:38.876724+00:00",
+  "trained_at_utc": "2026-12-23T22:58:58.814031+00:00",
   "dataset": "Ames Housing (OpenML house_prices)",
   "currency": "USD",
   "area_unit": "sq ft",
@@ -203,10 +203,10 @@
     {
       "Model": "Random Forest",
       "Best_Params": "{\"model__regressor__max_depth\": null, \"model__regressor__min_samples_leaf\": 1, \"model__regressor__n_estimators\": 200}",
-      "CV_MAE": 18310.756392128074,
-      "CV_RMSE": 27399.12420832913,
-      "CV_R2": 0.8850908849289667,
-      "Test_MAE": 17909.355240896526,
+      "CV_MAE": 18310.75639212806,
+      "CV_RMSE": 27399.124208329118,
+      "CV_R2": 0.8850908849289668,
+      "Test_MAE": 17909.355240896522,
       "Test_RMSE": 36338.5150654907,
       "Test_R2": 0.7050328898819824
     },
